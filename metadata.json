@@ -1,0 +1,6 @@
+{
+  "name": "chess v/s me and you",
+  "description": "A classic chess game against an opponent or computer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
